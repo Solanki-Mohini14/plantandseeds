@@ -1,0 +1,6 @@
+{
+  "name": "GreenRoots",
+  "description": "GreenRoots — Luxury Botanical E-Commerce Store for Indoor Plants, Outdoor Plants, Heirloom Seeds & Gardening Essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
